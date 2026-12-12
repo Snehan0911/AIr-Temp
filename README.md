@@ -1,6 +1,9 @@
-🌡️ Air Temperature Forecasting Using Time Series Analysis
+## 🌡️ Air Temperature Forecasting Using Time Series Analysis
 <p align="center">
-  <b>📊 Explore historical temperature patterns • 🤖 Compare forecasting models • 🔮 Predict future monthly temperatures</b>
+  <b> 
+    • 📊 Explore historical temperature patterns 
+    • 🤖 Compare forecasting models 
+    • 🔮 Predict future monthly temperatures</b>
 </p>🚀 About the Project
 This project analyzes historical monthly mean air temperature data from Changi Climate Station, Singapore, and uses time-series forecasting techniques to predict future monthly temperatures.
 
